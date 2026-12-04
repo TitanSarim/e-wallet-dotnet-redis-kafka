@@ -1,0 +1,11 @@
+@VaultPay.Api_HostAddress = http://localhost:5179
+
+GET {{VaultPay.Api_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{VaultPay.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
